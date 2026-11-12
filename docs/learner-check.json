@@ -1,0 +1,40 @@
+{
+  "chapter": 11,
+  "status": "passed",
+  "selected_paths": [
+    "/project/backend/tests"
+  ],
+  "scope": "Deterministic chapter contracts and negative cases; no model-quality or production claim",
+  "source_sha256": {
+    "backend/app/__init__.py": "f7fb8ffd9d4c2a1849ad0b2504ae02af443f9d481df19eb917c54ba8c48ac6eb",
+    "backend/app/api.py": "3a943919d6b862998bf976b217a8c7d93a715ef93bcde62525eb714644f3e24f",
+    "backend/app/domain.py": "4acdce0b93e343d53c01a58a5111a94b0581e9601ed785c721a428358e855a4e",
+    "backend/app/mcp_adapter.py": "5e6ef692c4ed0386f99016a735324432597ae2951a7348753ab8192768ed01df",
+    "backend/app/models.py": "bf8fcc791c0eb29c273eb70b142f519d4050555d860d2276cc58353edee325de",
+    "backend/app/payment_agent.py": "96df2a452e6c6c7663ff5d1372e2fd384dfee7855ddf86c68348c9b9026bde32",
+    "backend/app/payment_mcp.py": "3a861cbd5921ddd81d486803b18646b9336b95cedb75788b57e1daf090d041b5",
+    "backend/app/store.py": "2643c74fda8abba825f14382d4a1996dd9cabe4eee25687d4f765a19533cbf87",
+    "backend/app/telemetry.py": "c81b6dcdd14774bba8a361e6fd4218d89e3a1ac09eb3e4a840c508f08fd38eff",
+    "backend/tests/conftest.py": "cafa3253d69f6f358da67bc61dad16debd188cf2137fdf216aab7fd585eec8d8",
+    "backend/tests/test_domain.py": "fd30470f6445ea486ac32f8db7c157c0a0700b2257abc530dc2f5500cd714670",
+    "backend/tests/test_integration.py": "7983895341aefc7296121a357d74d4583f05447edaab8b14b0802909df55c67c"
+  },
+  "command": [
+    "/usr/local/bin/python",
+    "-m",
+    "pytest",
+    "-q",
+    "-p",
+    "no:cacheprovider",
+    "-o",
+    "asyncio_default_fixture_loop_scope=function",
+    "--junitxml=/tmp/learner-results.xml",
+    "/project/backend/tests"
+  ],
+  "exit_code": 0,
+  "tests": 30,
+  "skipped": 0,
+  "failures": [],
+  "next_step": "Explain the invariants and complete the independent exercise.",
+  "seconds": 41.463
+}
